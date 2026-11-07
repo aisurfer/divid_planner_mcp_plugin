@@ -1,6 +1,6 @@
 ---
 name: explain-my-plan
-description: "Explain a DIVID Planner result in plain words, from the numbers the tools return: where you are, what the model shows, what depends on you, what to check next. Also for questions like why a goal's likelihood is low or what a very bad year means."
+description: "Explain a DIVID Planner result in plain words, from the numbers the tools return: where you are, what the simulation model shows, what depends on you, what to check next. Also for questions like why a goal's likelihood is low or what a very bad year means."
 ---
 
 # Explain my plan

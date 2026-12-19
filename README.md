@@ -1,5 +1,7 @@
 # DIVID Savings & Investment Planner
 
+[DIVID Planner on Glama](https://glama.ai/mcp/connectors/ai.divid/planner)
+
 DIVID Planner helps you make a plan for the next 12 months for money you've already saved. It's for people in the US who are new to investing and care more about keeping their savings than chasing big gains.
 
 ## How it works
